@@ -1,7 +1,6 @@
 # USB CAN FD Converter (CFUC)
 
-[![Buy on Tindie](https://img.shields.io/badge/Tindie-Buy_USB_CAN_FD-fb5b1b?logo=tindie&logoColor=white)](https://www.tindie.com/stores/lll7/)
-[![Buy on Lectronz](https://img.shields.io/badge/Lectronz-Buy_in_EU-5468ff)](https://lectronz.com/stores/ucandevices)
+[![Tindie](https://img.shields.io/badge/Tindie-uCAN_store-fb5b1b?logo=tindie&logoColor=white)](https://www.tindie.com/products/lll7/canfd-can-usb-converter/)
 [![Product page](https://img.shields.io/badge/docs-ucandevices.github.io-1f6feb)](https://ucandevices.github.io/cfuc.html)
 
 > **Open source USB ↔ CAN FD bridge. ISO CAN FD and classic CAN to USB virtual COM port — no proprietary drivers on Windows, Linux or macOS. Python-can plugin included.**
@@ -14,7 +13,7 @@ The **CAN FD USB Converter (CFUC)** is a small open-source USB dongle built arou
 
 This repo is the **embedded firmware and hardware**. For the host-side python-can plugin and example scripts see [`tools/`](tools/).
 
-A commercial CAN FD adapter typically costs hundreds of euros. This one is around **$22** on Tindie.
+A commercial CAN FD adapter typically costs hundreds of euros; the CFUC is a low-cost, fully open alternative.
 
 ---
 
@@ -34,12 +33,8 @@ A commercial CAN FD adapter typically costs hundreds of euros. This one is aroun
 
 ## Where to buy
 
-| Where | Region | Link |
-|---|---|---|
-| **Tindie** | Worldwide | https://www.tindie.com/stores/lll7/ |
-| **Lectronz** | EU | https://lectronz.com/stores/ucandevices |
-| **Elty** | Poland / EU | https://elty.pl/ |
-| **Kamami** | Poland / EU | https://kamami.pl/ |
+The CFUC is sold on [Tindie](https://www.tindie.com/products/lll7/canfd-can-usb-converter/) (worldwide). If it shows as sold out, write to devices.ucan@gmail.com – we can tell you when the next batch ships, and custom variants or small batches are possible.
+All shops: [ucandevices.github.io/buy.html](https://ucandevices.github.io/buy.html)
 
 ---
 
@@ -118,7 +113,7 @@ See [`tools/CFUC_Upload.sh`](tools/CFUC_Upload.sh) for a one-shot flashing scrip
 ## FAQ
 
 **What is the cheapest open source USB CAN FD adapter?**
-The uCanDevices CAN FD USB Converter (CFUC) is around $22 and is fully open source — STM32G431 firmware in this repo, KiCad hardware sources in `pcb/`, python-can plugin in `tools/`. Commercial CAN FD adapters typically start at several hundred euros.
+The uCanDevices CAN FD USB Converter (CFUC) is a low-cost, fully open source adapter — STM32G431 firmware in this repo, KiCad hardware sources in `pcb/`, python-can plugin in `tools/`. Commercial CAN FD adapters typically start at several hundred euros.
 
 **Does it support ISO CAN FD or only non-ISO?**
 ISO CAN FD. The MCP2542FD transceiver and the STM32G431's FDCAN peripheral both support the ISO CAN FD specification (the one used in current automotive ECUs).
