@@ -1,6 +1,6 @@
 # USB CAN FD Converter (CFUC)
 
-[![Tindie](https://img.shields.io/badge/Tindie-uCAN_store-fb5b1b?logo=tindie&logoColor=white)](https://www.tindie.com/products/lll7/canfd-can-usb-converter/)
+[![Tindie](https://img.shields.io/badge/Tindie-uCAN_store-fb5b1b?logo=tindie&logoColor=white)](https://www.tindie.com/products/lll7/isolated-usb-can-fd-adapter-cfuc-iso-2/)
 [![Product page](https://img.shields.io/badge/docs-ucandevices.github.io-1f6feb)](https://ucandevices.github.io/cfuc.html)
 
 > **Open source USB ↔ CAN FD bridge. ISO CAN FD and classic CAN to USB virtual COM port — no proprietary drivers on Windows, Linux or macOS. Python-can plugin included.**
@@ -33,7 +33,7 @@ A commercial CAN FD adapter typically costs hundreds of euros; the CFUC is a low
 
 ## Where to buy
 
-The CFUC is sold on [Tindie](https://www.tindie.com/products/lll7/canfd-can-usb-converter/) (worldwide). If it shows as sold out, write to devices.ucan@gmail.com – we can tell you when the next batch ships, and custom variants or small batches are possible.
+The CFUC is now sold as its isolated successor, the CFUC-ISO, on [Tindie](https://www.tindie.com/products/lll7/isolated-usb-can-fd-adapter-cfuc-iso-2/) (worldwide). If it shows as sold out, write to devices.ucan@gmail.com – we can tell you when the next batch ships, and custom variants or small batches are possible.
 All shops: [ucandevices.github.io/buy.html](https://ucandevices.github.io/buy.html)
 
 ---
